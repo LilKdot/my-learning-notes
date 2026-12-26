@@ -11,3 +11,4 @@
 - Midjourney（AI绘画）
 - Suno（AI音乐）
 - 可灵（AI视频）
+你可以给我一个关注吗⭐
